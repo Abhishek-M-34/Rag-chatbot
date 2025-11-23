@@ -1,0 +1,38 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model cache (optional - remove if you want to cache models)
+.cache/
+models/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Large files
+*.pkl
+*.pickle
+*.h5
+*.model
